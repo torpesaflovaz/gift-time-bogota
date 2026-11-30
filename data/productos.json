@@ -76,7 +76,7 @@
   {
     "n": "Espuma Limpiadora Facial Centella Asiática Bioaqua",
     "c": "Cuidado",
-    "p": 16000,
+    "p": 20000,
     "o": 20000,
     "status": "available",
     "stock": 1,
@@ -112,7 +112,7 @@
   {
     "n": "BIOAQUA Rose Hyaluronic Acid – Mascarilla en Velo.",
     "c": "Cuidado",
-    "p": 1700,
+    "p": 2000,
     "o": 2000,
     "status": "available",
     "stock": 6,
@@ -131,7 +131,7 @@
   {
     "n": "Velo Facial Niacinamida+ Sandía -Sadoer",
     "c": "Cuidado",
-    "p": 1700,
+    "p": 2000,
     "o": 2000,
     "status": "available",
     "stock": 8,
@@ -150,7 +150,7 @@
   {
     "n": "Brillo labial con destellos — acabado glossy.",
     "c": "Maquillaje",
-    "p": 11200,
+    "p": 16000,
     "o": 16000,
     "status": "available",
     "stock": 2,
@@ -169,7 +169,7 @@
   {
     "n": "Kit de Cuidado Corporal Sadoer Coconut Hydrate Hidratante y Suavizante",
     "c": "Cuidado",
-    "p": 23800,
+    "p": 28000,
     "o": 28000,
     "status": "available",
     "stock": 3,
