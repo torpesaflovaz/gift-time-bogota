@@ -818,8 +818,8 @@
     "c": "Maquillaje",
     "p": 8500,
     "o": 10000,
-    "status": "outofstock",
-    "stock": 0,
+    "status": "available",
+    "stock": 1,
     "img": "assets/productos/producto-corrector-rebel-girl.jpg",
     "description": "Corrector hidratante de cobertura media a alta y acabado mate. Es cremoso, ligero y ayuda a lograr una cobertura uniforme. Disponible en tonos  3; confirma tu tono por WhatsApp.",
     "descriptionStyle": {
